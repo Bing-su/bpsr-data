@@ -35,17 +35,17 @@ jobs:
         run: |
           let meta = fd "meta.pkg$" ./_bpsr
           let langs = [
-            "english",
+            # "english",
             "chinese",
             "japanese",
-            "traditionalchinese",
+            # "traditionalchinese",
             "korean",
-            "thai",
-            "indonesian",
-            "german",
-            "french",
-            "spanish",
-            "portuguese"
+            # "thai",
+            # "indonesian",
+            # "german",
+            # "french",
+            # "spanish",
+            # "portuguese"
           ]
           bpsr-tool il2cpp --pkg $meta --output ./_dll
           print "::debug::Extracted DLLs"
