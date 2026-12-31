@@ -4589,5 +4589,70 @@
     "WishNum": 0,
     "WishPercent": 0,
     "Work": 1
+  },
+  "4004": {
+    "AwardPackageGroup": [50202280, 50202270, 50202260, 50202250],
+    "Banner": [
+      ["ui/textures/gasha/gasha_panel_ip_08", "ui/textures/gasha/gasha_fashion_ip_08"],
+      ["ui/textures/gasha/gasha_panel_ip_08", "ui/textures/gasha/gasha_fashion_ip_08"],
+      ["ui/prefabs/gasha/gasha_fashion_banner_ip_tpl_8"]
+    ],
+    "BannerTips": "异世奇遇",
+    "BannerTitle": "ui/textures/gasha/gasha_vehicle_ip_08",
+    "BannerVideo": [],
+    "Bind": [996, 1],
+    "Cost": [13022, 1],
+    "CostSecond": [13022, 10],
+    "Currency": [13022, 10003],
+    "Cutscene": [
+      [50200301, 50200302, 50200303, 50200303],
+      [50200304, 50200305, 50200306, 50200306]
+    ],
+    "FunctionId": 800826,
+    "GashaIconPreview": [
+      "item_icons_gasha_01",
+      "item_icons_gasha_02",
+      "item_icons_gasha_04",
+      "item_icons_gasha_05"
+    ],
+    "GashaProbabilityDesc": [
+      "基础概率86.0000%",
+      "基础概率12.0000%",
+      "基础概率1.8500%（含保底综合概率3.8102%）",
+      "基础概率0.1500%（含保底综合概率1.2185%）"
+    ],
+    "GashaType": 1,
+    "HelpSys": 300294,
+    "Id": 4004,
+    "IfWish": 0,
+    "Limit": 3000,
+    "LimitRefreshTimer": 100,
+    "MallItemId": 85020347,
+    "Name": "特恩佩斯特秘藏",
+    "Note": "绑定池",
+    "OpenType": 5,
+    "Permanent": 0,
+    "PoolDesc": "喵露克斯商会特别推出异世界联动扭蛋活动。<br><br>※本次活动需使用专属的<color=#eed335>转生史莱姆·扭蛋币</color>进行抽取。该扭蛋币可通过「异世冒险事件簿」限时目标任务限量获取！也可在「异世界商店」消耗<color=#eed335>蔷薇宝石x60</color>直接购买。累计抽取达到指定次数，还可在「史莱姆的收藏清单」中领取累抽返利，限量获得额外抽奖道具。请注意，该扭蛋币仅可在本次联动活动期间使用。<br>※本次扭蛋的保底次数为<color=#ffe2af>独立计算</color>，不会继承至其他扭蛋活动，也不与其他扭蛋的保底次数相互影响。<br>※本次扭蛋中获得的所有奖励均为<color=#ffe2af>绑定道具</color>：<br>     所有联动道具在本次活动结束后暂无其他获取途径。<br>    <color=#FF8000>【珍稀扭蛋】</color>、<color=#eed335>【高级扭蛋】</color>和<color=#ab85f6>【中级扭蛋】</color>内的联动道具（家具道具除外）仅能抽取获得。<br><br>※<color=#eed335>【高级扭蛋】</color>中的外观类道具在重复获得时会自动转化为<color=#eed335>异世奇遇之心·转生史莱姆x1</color>。<br>※<color=#ab85f6>【中级扭蛋】</color>中的外观类道具在重复获得时会自动转化为<color=#ab85f6>异世界金喵券·其四x180</color>。<br>※联动活动结束后，可前往万事屋「猫眼」喵尼娅处将未使用的联动扭蛋币和金喵券回收为游星纪念章。<br><br>在本次扭蛋活动中：<br>获取<color=#FF8000>【珍稀扭蛋】</color>的基础概率为<color=#ffe2af>0.1500%</color>，综合概率(含保底)为<color=#ffe2af>1.2185%</color>，最多<color=#ffe2af>100</color>次扭蛋必定能通过保底获取<color=#FF8000>【珍稀扭蛋】</color>，当获得<color=#FF8000>【珍稀扭蛋】</color>时，将获得：<color=#FF8000>异世奇遇礼盒·转生史莱姆</color>。<br><br>获取<color=#eed335>【高级扭蛋】</color>的基础概率为<color=#ffe2af>1.8500%</color>，综合概率(含保底)为<color=#ffe2af>3.8102%</color>，最多<color=#ffe2af>30</color>次扭蛋必定能通过保底获取<color=#eed335>【高级扭蛋】</color>或以上品质的道具。当通过保底获取<color=#eed335>【高级扭蛋】</color>或以上品质的道具时，有<color=#ffe2af>99.8500%</color>的概率为<color=#eed335>【高级扭蛋】</color>，有<color=#ffe2af>0.1500%</color>的概率为<color=#FF8000>【珍稀扭蛋】</color>，当获得<color=#eed335>【高级扭蛋】</color>时，将按对应概率随机获取以下道具的其中一个：<br>    <color=#eed335>异世奇遇之心·转生史莱姆</color> <color=#ffe2af>60.0000%</color><br>    <color=#eed335>利姆鲁玩偶·头饰</color> <color=#ffe2af>20.0000%</color><br>    <color=#eed335>史莱姆玩偶·头饰</color> <color=#ffe2af>20.0000%</color><br><br>获取<color=#ab85f6>【中级扭蛋】</color>的基础概率为<color=#ffe2af>12.0000%</color>，当获取<color=#ab85f6>【中级扭蛋】</color>时，将按对应概率随机获取以下道具的其中一个：<br>    <color=#ab85f6>利姆鲁·T恤</color> <color=#ffe2af>16.6667%</color><br>    <color=#ab85f6>史莱姆·T恤</color> <color=#ffe2af>16.6667%</color><br>    <color=#eed335>等身立牌·利姆鲁</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·魔王利姆鲁</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·米莉姆</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·迪亚波罗</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·维鲁德拉</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·暴风龙</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·红丸</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·朱菜</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·紫苑</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·苍影</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>等身立牌·岚牙</color> <color=#ffe2af>6.0606%</color><br><br>获取<color=#9cb9ef>【普通扭蛋】</color>的基础概率为<color=#ffe2af>86.0000%</color>，当获取<color=#9cb9ef>【普通扭蛋】</color>时，将按对应概率随机获取以下道具的其中一个：<br>    <color=#eed335>迷你立牌·利姆鲁</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·魔王利姆鲁</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·米莉姆</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·迪亚波罗</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·维鲁德拉</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·暴风龙</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·红丸</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·朱菜</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·紫苑</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·苍影</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>迷你立牌·岚牙</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>海报·魔国联邦的留影·一</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·三</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·四</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·五</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·六</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·七</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·八</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·九</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十一</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十二</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十三</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十四</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十五</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十六</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十七</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十八</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·十九</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十一</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十二</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十三</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十四</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>海报·魔国联邦的留影·二十五</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>徽章·利姆鲁·新星（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·利姆鲁·史莱姆的休息日（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·利姆鲁·圆滚滚（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·米莉姆·破坏的暴君（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·米莉姆·玩耍时间（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·迪亚波罗·原初之黑（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·迪亚波罗·恶魔的忠诚（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·维鲁德拉·爽朗的姿态（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·维鲁德拉·圣典时间（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·维鲁德拉·暴风龙（家具）</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>徽章·岚牙·影中守护者（家具）</color> <color=#ffe2af>2.0553%</color><br>※家具类道具品质以家具品质为准。",
+    "Quality": [1, 2, 3, 4],
+    "QualityTitle": ["普通奖品预览", "中级奖品预览", "高级奖品预览", "珍稀奖品预览"],
+    "ResonancePrefab": "",
+    "ShareGuarantee": 996,
+    "ShopFunc": 850200,
+    "ShopIcon": "ui/atlas/item/c_tab_icon/com_icon_tab_356",
+    "Show": 1,
+    "Sort": 996,
+    "Sticker": [
+      "ui/atlas/gasha/gasha_tab_fishing_ip_on_8",
+      "ui/atlas/gasha/gasha_tab_fishing_ip_off_8"
+    ],
+    "StickerEffect": "ui_sfx_niudan_tab_002",
+    "TimerId": 70011,
+    "WishItem": [],
+    "WishItemPic": [],
+    "WishLimit": 0,
+    "WishLimitTime": 0,
+    "WishNum": 0,
+    "WishPercent": 0,
+    "Work": 1
   }
 }

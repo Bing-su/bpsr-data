@@ -289,6 +289,47 @@
     "UnlockCondition": [[2, 170100, 2]],
     "WeaponSkinId": 7430001
   },
+  "16": {
+    "AttackShow": [
+      [0, 11330],
+      [1, 11330]
+    ],
+    "Create": 0,
+    "Element": 1,
+    "Icon": "ui/atlas/profession/profession_horizontal_01",
+    "Id": 16,
+    "Index": 96,
+    "Intro": "<color=#fcbe03>원거리</color> 전투에 능하며, 뛰어난 공격력을 지니고 있습니다.<br>멀리서 고빈도 공격으로 광범위의 적에게 타격을 줄 수 있습니다. <color=#fcbe03>각인 확률 보너스</color>를 높이면 발동 빈도가 증가합니다.<br>근거리에서 <color=#fcbe03>차징</color>해 강력한 폭발 대미지를 줄 수 있습니다. <color=#fcbe03>치명타 확률</color>을 높여 큰 수익을 얻을 수 있습니다.",
+    "IsOpen": false,
+    "LineFeedName": "리무루",
+    "MainTalentIcon": "ui/textures/talent_new/talent_icon",
+    "MainTalentSelectedIcon": "ui/textures/talent_new/talent_icon",
+    "MasteryDes": [
+      ["", "흑염 돌진참/염광 관류 원소 대미지 증가<br>"],
+      ["", "흑염 돌진참/염광 관류 원소 대미지 증가<br>"]
+    ],
+    "Name": "리무루",
+    "NormalAttackSkill": [2701],
+    "NormalSkill": [2705],
+    "PlayerSchoolIcon": "ui/atlas/talent/talent_tag_small_icon_2",
+    "ProfessionBrokeExtraItem": [[1052403, 1052411, 1052419, 1052301, 1052315, 1052312]],
+    "ProfessionId": 16,
+    "ProfessionStarExtraItem": [[1020006]],
+    "RangeType": 1,
+    "SchoolIcon": "ui/atlas/item/c_tab_icon/com_icon_tab_79",
+    "ShowTalentStage": [],
+    "SpecialSkill": [2704],
+    "StrOrIntOrDexShow": [
+      [0, 11030],
+      [1, 11030]
+    ],
+    "Talent": 1,
+    "TalentColor": "#db8787",
+    "TalentSkill": [],
+    "UltimateSkill": [2706],
+    "UnlockCondition": [[2, 170100, 2]],
+    "WeaponSkinId": 7440001
+  },
   "2": {
     "AttackShow": [
       [0, 11340],

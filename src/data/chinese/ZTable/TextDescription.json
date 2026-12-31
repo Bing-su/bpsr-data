@@ -1683,7 +1683,7 @@
     "Description": "每<style=\"accent-gn\">2</style>点力量、智力、敏捷，转化为<style=\"accent-gn\">1</style>点攻击力<br>每<style=\"accent-gn\">1</style>点耐力转化为<style=\"accent-gn\">8</style>点生命上限<br>每<style=\"accent-gn\">1%</style>急速转化为<style=\"accent-gn\">0.6%</style>攻击速度和<style=\"accent-gn\">1%</style>施法速度<br>每<style=\"accent-gn\">1%</style>全能提高<style=\"accent-gn\">0.35%</style>造成伤害、治疗和施加护盾时的百分比加成，以及<style=\"accent-gn\">0.15%</style>受到伤害时的伤害减免<br>每<style=\"accent-gn\">1%</style>精通转化为<style=\"accent-gn\">0.5%</style>通用伤害提升",
     "Id": 1210,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "工匠之力",
     "Type": 1
   },
@@ -1755,7 +1755,7 @@
     "Description": "每<style=\"accent-gn\">2</style>点力量、智力、敏捷，转化为<style=\"accent-gn\">1</style>点攻击力。<br>每<style=\"accent-gn\">1</style>点耐力转化为<style=\"accent-gn\">8</style>点生命上限。<br>你的<style=\"accent-gn\">暴击%</style>、<style=\"accent-gn\">幸运%</style>、<style=\"accent-gn\">精通%</style>、<style=\"accent-gn\">急速%</style>和<style=\"accent-gn\">全能%</style>将失去原有效果，获得新的能力：当前共鸣技能的技能伤害必定暴击，但是暴击伤害固定以<style=\"accent-gn\">暴击%+幸运%+精通%+急速%+全能%</style>的总和结算。",
     "Id": 1219,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "能力转化",
     "Type": 1
   },
@@ -1829,6 +1829,14 @@
     "Par": 0,
     "ShowRule": 1,
     "Text": "幻灭冲击",
+    "Type": 1
+  },
+  "1230": {
+    "Description": "每<style=\"accent-gn\">2</style>点力量、智力、敏捷，转化为<style=\"accent-gn\">1</style>点攻击力<br>每<style=\"accent-gn\">1</style>点耐力转化为<style=\"accent-gn\">8</style>点生命上限<br>每<style=\"accent-gn\">1%</style>急速转化为<style=\"accent-gn\">1%</style>攻击速度和<style=\"accent-gn\">1.5%</style>黑炎突进斩冷却速度<br>每<style=\"accent-gn\">1%</style>全能提高<style=\"accent-gn\">0.35%</style>造成伤害、治疗和施加护盾时的百分比加成，以及<style=\"accent-gn\">0.15%</style>受到伤害时的伤害减免<br>每<style=\"accent-gn\">1%</style>精通转化为<style=\"accent-gn\">1.85%</style>黑炎突进斩和炎光贯流元素伤害",
+    "Id": 1230,
+    "Par": 0,
+    "ShowRule": 1,
+    "Text": "能力重构",
     "Type": 1
   },
   "1500": {

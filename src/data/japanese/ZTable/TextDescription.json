@@ -1528,7 +1528,7 @@
     "Type": 3
   },
   "1191": {
-    "Description": "自身の周囲<style=\"accent-gn\">5</style>mにフレイムショックを与え、接触したエネミーに攻撃力の<style=\"accent-gn\">100%</style>の<style=\"magic\">魔法ダメージ</style>を与える。",
+    "Description": "自身の周囲<style=\"accent-gn\">5</style>mに焔波を与え、接触したエネミーに攻撃力の<style=\"accent-gn\">100%</style>の<style=\"magic\">魔法ダメージ</style>を与える。",
     "Id": 1191,
     "Par": 3401191,
     "ShowRule": 1,
@@ -1683,7 +1683,7 @@
     "Description": "筋力、知力、敏捷<style=\"accent-gn\">2</style>ごとに攻撃力<style=\"accent-gn\">1</style>に変換<br>耐久力<style=\"accent-gn\">1</style>ごとに最大HP<style=\"accent-gn\">8</style>に変換<br>ファスト<style=\"accent-gn\">1%</style>ごとに攻撃速度<style=\"accent-gn\">0.6%</style>と詠唱速度<style=\"accent-gn\">1%</style>に変換<br>万能<style=\"accent-gn\">1%</style>ごとに与ダメージ、回復力、バリア付与時のボーナス比率+<style=\"accent-gn\">0.35%</style>、および被ダメージ軽減+<style=\"accent-gn\">0.15%</style><br>器用さ<style=\"accent-gn\">1%</style>ごとに全ダメージ+<style=\"accent-gn\">0.5%</style>に変換",
     "Id": 1210,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "工匠の力",
     "Type": 1
   },
@@ -1755,7 +1755,7 @@
     "Description": "筋力、知力、敏捷<style=\"accent-gn\">2</style>ptにつき、攻撃力<style=\"accent-gn\">1</style>ptに変換する。<br>耐久力<style=\"accent-gn\">1</style>ptにつき、最大HP<style=\"accent-gn\">8</style>ptに変換する。<br>自身の<style=\"accent-gn\">会心%</style>、<style=\"accent-gn\">幸運%</style>、<style=\"accent-gn\">器用さ%</style>、<style=\"accent-gn\">ファスト%</style>、<style=\"accent-gn\">万能%</style>はもとの効果を失い、以下の新たな能力を獲得する：現在の共鳴スキルのスキルダメージが必ず会心になるが、会心ダメージは<style=\"accent-gn\">会心%+幸運%+器用さ%+ファスト%+万能%</style>の合計値で固定計算される。",
     "Id": 1219,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "能力変換",
     "Type": 1
   },
@@ -1829,6 +1829,14 @@
     "Par": 0,
     "ShowRule": 1,
     "Text": "幻滅の衝撃",
+    "Type": 1
+  },
+  "1230": {
+    "Description": "筋力、知力、敏捷<style=\"accent-gn\">2</style>ごとに攻撃力<style=\"accent-gn\">1</style>に変換<br>耐久力<style=\"accent-gn\">1</style>ごとに最大HP<style=\"accent-gn\">8</style>に変換<br>ファスト<style=\"accent-gn\">1%</style>ごとに攻撃速度<style=\"accent-gn\">1%</style>と黒炎突進斬のリキャスト速度<style=\"accent-gn\">1.5%</style>に変換<br>万能<style=\"accent-gn\">1%</style>ごとに与ダメージ、回復力、バリア付与時のボーナス比率+<style=\"accent-gn\">0.35%</style>、および被ダメージ軽減+<style=\"accent-gn\">0.15%</style><br>器用さ<style=\"accent-gn\">1%</style>ごとに黒炎突進斬と炎光貫流の属性ダメージ+<style=\"accent-gn\">1.85%</style>に変換",
+    "Id": 1230,
+    "Par": 0,
+    "ShowRule": 1,
+    "Text": "能力再構築",
     "Type": 1
   },
   "1500": {

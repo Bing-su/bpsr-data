@@ -4556,6 +4556,22 @@
     "Remark": "S1钥匙库",
     "TargetType": 1
   },
+  "940101": {
+    "Description": "モンスターのHPと攻撃力が大幅に上昇する。戦闘開始から一定時間が経過すると、モンスターはすべての力を解放する",
+    "Effect": [[1, 4, 852596, 0]],
+    "EffectTime": [[]],
+    "EffectType": 2,
+    "GsChange": 0,
+    "Icon": "ui/atlas/affix/com_affix_waiqiangzhonggan",
+    "Id": 940101,
+    "IsShowUI": true,
+    "Level": 1,
+    "Mutex": [],
+    "Name": "魔素乱流",
+    "PauseLogic": [],
+    "Remark": "",
+    "TargetType": 2
+  },
   "95": {
     "Description": "プレイヤーの最大HP+20%",
     "Effect": [[1, 1, 873413, 0]],

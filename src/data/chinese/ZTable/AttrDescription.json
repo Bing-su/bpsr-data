@@ -111,6 +111,10 @@
     "Description": "效果：魔法增效强度<style=\"accent-gn\">+{*Decision.unmarknormal(2)*}</style><br>（持续<style=\"accent-gn\">10</style>分钟，重复使用可叠加时间，上限<style=\"accent-gn\">720</style>分钟）",
     "Id": 2033180
   },
+  "2110195": {
+    "Description": "可选择暴击、急速、幸运、精通、全能中任意一个属性值+<style=\"accent-gn\">{*Decision.unmarknormal(1)*}</style>。<br>技能装载时默认选中暴击，非战斗状态下，每次释放当前共鸣技能，将依次切换急速、幸运、精通、全能；释放其他技能5秒内或进入战斗状态后，则无法再进行属性切换。",
+    "Id": 2110195
+  },
   "2200010": {
     "Description": "敬请期待",
     "Id": 2200010
@@ -304,7 +308,7 @@
     "Id": 2200480
   },
   "2200490": {
-    "Description": "每次施放<linktext=1584><style=\"ItemQuality_5\">坠龙闪</style></linktext>、<linktext=1585><style=\"ItemQuality_5\">神影斩</style></linktext>叠加<style=\"accent-gn\">4</style>层<style=\"accent-gn\">雷压</style>，<style=\"accent-gn\">雷压</style>最多可叠加<style=\"accent-gn\">8</style>层。<br>雷切施放速度大幅提升。",
+    "Description": "强化<style=\"accent-gn\">拔刀真空波</style>，每次施放<linktext=1584><style=\"ItemQuality_5\">坠龙闪</style></linktext>、<linktext=1585><style=\"ItemQuality_5\">神影斩</style></linktext>时，可叠加的<style=\"accent-gn\">雷压</style>提升至<style=\"accent-gn\">4</style>层，<style=\"accent-gn\">雷压</style>最多可叠加<style=\"accent-gn\">8</style>层。<br>雷切施放速度大幅提升。",
     "Id": 2200490
   },
   "2200500": {

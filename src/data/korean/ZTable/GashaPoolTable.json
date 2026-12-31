@@ -4949,5 +4949,75 @@
     "WishNum": 0,
     "WishPercent": 0,
     "Work": 1
+  },
+  "4004": {
+    "AwardPackageGroup": [50202280, 50202270, 50202260, 50202250],
+    "Banner": [
+      ["ui/textures/gasha/gasha_panel_ip_08", "ui/textures/gasha/gasha_fashion_ip_08"],
+      ["ui/textures/gasha/gasha_panel_ip_08", "ui/textures/gasha/gasha_fashion_ip_08"],
+      ["ui/prefabs/gasha/gasha_fashion_banner_ip_tpl_8"]
+    ],
+    "BannerTips": "이세계 만남",
+    "BannerTitle": "ui/textures/gasha/gasha_vehicle_ip_08",
+    "BannerVideo": [],
+    "Bind": [996, 1],
+    "Cost": [13022, 1],
+    "CostSecond": [13022, 10],
+    "Currency": [13022, 10003],
+    "Cutscene": [
+      [50200301, 50200302, 50200303, 50200303],
+      [50200304, 50200305, 50200306, 50200306]
+    ],
+    "FunctionId": 800826,
+    "GashaIconPreview": [
+      "item_icons_gasha_01",
+      "item_icons_gasha_02",
+      "item_icons_gasha_04",
+      "item_icons_gasha_05"
+    ],
+    "GashaProbabilityDesc": [
+      "기본 확률 86.0000%",
+      "기본 확률 12.0000%",
+      "기본 확률 1.8500% (보장 포함 종합 확률 3.8102%)",
+      "기본 확률 0.1500% (보장 포함 종합 확률 1.2185%)"
+    ],
+    "GashaType": 1,
+    "HelpSys": 300294,
+    "Id": 4004,
+    "IfWish": 0,
+    "Limit": 3000,
+    "LimitRefreshTimer": 100,
+    "MallItemId": 85020347,
+    "Name": "템페스트의 보물",
+    "Note": "绑定池",
+    "OpenType": 5,
+    "Permanent": 0,
+    "PoolDesc": "냥룩스 상회에서 특별한 이세계 콜라보 뽑기 이벤트를 선보입니다.<br><br>※ 이번 이벤트는 전용 <color=#eed335>전생슬・뽑기 코인</color>을 사용하여 진행됩니다. 해당 뽑기 코인은 「이세계 모험 사건부」 기간 한정 목표 퀘스트를 통해 한정 수량 획득할 수 있으며, 「이세계 상점」에서 <color=#eed335>장미석x60</color>개로 직접 구매할 수도 있습니다. 누적 뽑기 횟수가 지정된 횟수에 도달하면 「슬라임의 수집 목록」에서 누적 뽑기 보상을 수령하여 추가 뽑기 아이템을 한정 수량 획득할 수 있습니다. 주의: 해당 뽑기 코인은 이번 콜라보 이벤트 기간 동안에만 사용 가능합니다.<br>※ 이번 뽑기의 보장 횟수는 <color=#ffe2af>독립 계산</color>되어 이벤트 종료 후 다른 뽑기 이벤트로 계승되지 않으며, 다른 뽑기 이벤트의 보장 횟수와 서로 영향을 끼치지 않습니다.<br>※ 이번 뽑기 이벤트에서 획득한 모든 보상은 <color=#ffe2af>귀속 아이템</color>입니다.<br>     모든 콜라보 아이템은 이번 이벤트 종료 후 현재로서는 다른 경로를 통해 획득할 수 없습니다.<br>    <color=#FF8000>[희귀 뽑기]</color>, <color=#eed335>[고급 뽑기]</color> 및 <color=#ab85f6>[중급 뽑기]</color>의 콜라보 아이템(가구 아이템 제외)은 뽑기로만 획득 가능합니다.<br><br>※<color=#eed335>[고급 뽑기]</color> 중의 외형 아이템은 중복 획득 시 자동으로 <color=#eed335>이세계 만남의 마음・전생슬 x1</color>로 변환됩니다.<br>※<color=#ab85f6>[중급 뽑기]</color> 중의 외형 아이템은 중복 획득 시 자동으로 <color=#ab85f6>이세계 골드 냥 쿠폰・네 번째 x180</color>으로 변환됩니다.<br>※ 콜라보 이벤트 종료 후 만물상 「캣츠아이」의 냐니아를 통해 사용하지 않은 콜라보 뽑기 코인과 골드 냥 쿠폰을 유성 기념 배지로 회수할 수 있습니다.<br><br>해당 뽑기 이벤트 안내:<br><color=#FF8000>[희귀 뽑기]</color>의 기본 확률은 <color=#ffe2af>0.1500%</color>입니다. 종합 확률(보장 포함)은 <color=#ffe2af>1.2185%</color>이며, 최대 <color=#ffe2af>100</color>회 뽑기 시 보장으로 반드시 <color=#FF8000>[희귀 뽑기]</color>를 획득할 수 있습니다. <color=#FF8000>[희귀 뽑기]</color> 획득 시 <color=#FF8000>이세계 만남 선물 상자・전생슬</color>을 획득할 수 있습니다.<br><br><color=#eed335>[고급 뽑기]</color>의 기본 확률은 <color=#ffe2af>1.8500%</color>이며, 종합 확률(보장 포함)은 <color=#ffe2af>3.8102%</color>입니다. 최대 <color=#ffe2af>30</color>회 뽑기 시 반드시 보장으로 <color=#eed335>[고급 뽑기]</color> 이상 등급의 아이템을 획득할 수 있습니다. 보장으로 <color=#eed335>[고급 뽑기]</color> 이상 등급의 아이템을 획득 시, <color=#ffe2af>99.8500%</color>의 확률로 <color=#eed335>[고급 뽑기]</color>, <color=#ffe2af>0.1500%</color>의 확률로 <color=#FF8000>[희귀 뽑기]</color>를 획득할 수 있습니다. <color=#eed335>[고급 뽑기]</color> 획득 시, 아래의 아이템 중 1개가 확률에 따라 랜덤으로 지급됩니다:<br>    <color=#eed335>이세계 만남의 마음・전생슬</color> <color=#ffe2af>60.0000%</color><br>    <color=#eed335>리무루 인형・머리 장식</color> <color=#ffe2af>20.0000%</color><br>    <color=#eed335>슬라임 인형・머리 장식</color> <color=#ffe2af>20.0000%</color><br><br><color=#ab85f6>[중급 뽑기]</color>의 기본 확률은 <color=#ffe2af>12.0000%</color>입니다. <color=#ab85f6>[중급 뽑기]</color> 획득 시, 아래의 아이템 중 1개가 랜덤으로 지급됩니다:<br>    <color=#ab85f6>리무루・티셔츠</color> <color=#ffe2af>16.6667%</color><br>    <color=#ab85f6>슬라임・티셔츠</color> <color=#ffe2af>16.6667%</color><br>    <color=#eed335>등신대 스탠드・리무루</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・마왕 리무루</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・밀림</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・디아블로</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・베루도라</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・폭풍룡</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・베니마루</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・슈나</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・시온</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・소우에이</color> <color=#ffe2af>6.0606%</color><br>    <color=#eed335>등신대 스탠드・란가</color> <color=#ffe2af>6.0606%</color><br><br><color=#9cb9ef>[일반 뽑기]</color>의 기본 확률은 <color=#ffe2af>86.0000%</color>입니다. <color=#9cb9ef>[일반 뽑기]</color> 획득 시, 아래의 아이템 중 1개가 랜덤으로 지급됩니다:<br>    <color=#eed335>미니 스탠드・리무루</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・마왕 리무루</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・밀림</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・디아블로</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・베루도라</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・폭풍룡</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・베니마루</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・슈나</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・시온</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・소우에이</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>미니 스탠드・란가</color> <color=#ffe2af>0.5481%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・1</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・2</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・3</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・4</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・5</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・6</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・7</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・8</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・9</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・10</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・11</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・12</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・13</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・14</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・15</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・16</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・17</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・18</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・19</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・20</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・21</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・22</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・23</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・24</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>포스터・마국연방의 기념사진・25</color> <color=#ffe2af>2.8545%</color><br>    <color=#eed335>배지・리무루・신성 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・리무루・슬라임의 휴일 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・리무루・동글동글 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・밀림・파괴의 폭군 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・밀림・놀이 시간 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・디아블로・태초의 흑 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・디아블로・악마의 충성 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・베루도라・호쾌한 자태 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・베루도라・성전 타임 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・베루도라・폭풍룡 (가구)</color> <color=#ffe2af>2.0553%</color><br>    <color=#eed335>배지・란가・그림자 속 수호자 (가구)</color> <color=#ffe2af>2.0553%</color><br>※ 가구 아이템의 등급은 가구 등급이 기준입니다.",
+    "Quality": [1, 2, 3, 4],
+    "QualityTitle": [
+      "일반 상품 미리보기",
+      "중급 상품 미리보기",
+      "고급 상품 미리보기",
+      "희귀 상품 미리보기"
+    ],
+    "ResonancePrefab": "",
+    "ShareGuarantee": 996,
+    "ShopFunc": 850200,
+    "ShopIcon": "ui/atlas/item/c_tab_icon/com_icon_tab_356",
+    "Show": 1,
+    "Sort": 996,
+    "Sticker": [
+      "ui/atlas/gasha/gasha_tab_fishing_ip_on_8",
+      "ui/atlas/gasha/gasha_tab_fishing_ip_off_8"
+    ],
+    "StickerEffect": "ui_sfx_niudan_tab_002",
+    "TimerId": 70011,
+    "WishItem": [],
+    "WishItemPic": [],
+    "WishLimit": 0,
+    "WishLimitTime": 0,
+    "WishNum": 0,
+    "WishPercent": 0,
+    "Work": 1
   }
 }

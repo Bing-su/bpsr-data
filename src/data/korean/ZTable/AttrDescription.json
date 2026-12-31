@@ -111,6 +111,10 @@
     "Description": "효과: 마법 증폭 강도 +<style=\"accent-gn\">{*Decision.unmarknormal(2)*}</style>.<br>(<style=\"accent-gn\">10</style>분 지속, 중복 사용 시 시간 중첩 가능. 최대치는 <style=\"accent-gn\">720</style>분)",
     "Id": 2033180
   },
+  "2110195": {
+    "Description": "치명타, 속공, 행운, 숙련, 만능 중 원하는 능력치 하나를 선택해 <style=\"accent-gn\">{*Decision.unmarknormal(1)*}</style> 증가시킬 수 있습니다.<br>스킬 장착 시 기본적으로 치명타가 선택되며, 비전투 상태에서 해당 공명 스킬을 사용할 때마다 속공, 행운, 숙련, 만능 순으로 전환됩니다. 다른 스킬을 사용하고 5초 이내 또는 전투 상태에 진입한 후에는 능력치를 전환할 수 없습니다.",
+    "Id": 2110195
+  },
   "2200010": {
     "Description": "공개 예정",
     "Id": 2200010
@@ -304,7 +308,7 @@
     "Id": 2200480
   },
   "2200490": {
-    "Description": "<linktext=1584><style=\"ItemQuality_5\">용섬</style></linktext>, <linktext=1585><style=\"ItemQuality_5\">그림자 베기</style></linktext>를 시전할 때마다 <style=\"accent-gn\">뇌압</style>이 <style=\"accent-gn\">4</style>스택씩 중첩됩니다. <style=\"accent-gn\">뇌압</style>은 최대 <style=\"accent-gn\">8</style>스택까지 중첩 가능합니다.<br>뇌절의 시전 속도를 대폭 상승시킵니다.",
+    "Description": "<style=\"accent-gn\">발도 진공파</style>를 강화하여 <linktext=1584><style=\"ItemQuality_5\">용섬</style></linktext>, <linktext=1585><style=\"ItemQuality_5\">그림자 베기</style></linktext>를 시전할 때 중첩되는 <style=\"accent-gn\">뇌압</style>이 <style=\"accent-gn\">4</style>스택으로 증가합니다. <style=\"accent-gn\">뇌압</style>은 최대 <style=\"accent-gn\">8</style>스택까지 중첩됩니다.<br>뇌절의 시전 속도가 대폭 증가합니다.",
     "Id": 2200490
   },
   "2200500": {
@@ -2512,7 +2516,7 @@
     "Id": 2208500
   },
   "2208510": {
-    "Description": "<linktext=1630><style=\"ItemQuality_5\">유수화참</style></linktext>, <linktext=1627><style=\"ItemQuality_5\">해방된 유성</style></linktext> 및 강화 스킬(<linktext=1628><style=\"ItemQuality_5\">염마천락살</style></linktext>) 시전 시 <linktext=1211><style=\"ItemQuality_5\">업화의 연격</style></linktext>을 최대 <style=\"accent-gn\">2</style>스택 소모하여 소모한 스택당 해당 스킬에 불 원소 보너스를 <style=\"accent-gn\">10%</style> 부여합니다.",
+    "Description": "<linktext=1630><style=\"ItemQuality_5\">유수화참</style></linktext>, <linktext=1627><style=\"ItemQuality_5\">해방된 유성</style></linktext> 및 강화 스킬(<linktext=1628><style=\"ItemQuality_5\">염마천락살</style></linktext>) 시전 시 <linktext=1211><style=\"ItemQuality_5\">업화의 연격</style></linktext>을 최대 <style=\"accent-gn\">2</style>스택 소모하여, 소모한 <linktext=1211><style=\"ItemQuality_5\">업화의 연격</style></linktext> 스택당 해당 스킬에 불 원소 보너스를 <style=\"accent-gn\">10%</style> 부여합니다.",
     "Id": 2208510
   },
   "2208520": {
@@ -3760,7 +3764,7 @@
     "Id": 3003080
   },
   "3003210": {
-    "Description": "<style=\"accent-gn\">5</style>초마다 자신의 다음 대미지가 <linktext=1208><style=\"ItemQuality_5\">허망의 판결</style></linktext>을 발동합니다. 숙련 <style=\"accent-gn\">1%</style>당 <linktext=1208><style=\"ItemQuality_5\">허망의 판결</style></linktext>의 원소 보너스가 <style=\"accent-gn\">0.65%</style> 증가합니다.",
+    "Description": "<style=\"accent-gn\">5</style>초마다 자신의 다음 대미지가 <linktext=1208><style=\"ItemQuality_5\">허망의 판결</style></linktext>을 발동합니다. 숙련 <style=\"accent-gn\">1%</style>당 해당 효과의 원소 보너스가 <style=\"accent-gn\">0.65%</style> 증가합니다.",
     "Id": 3003210
   },
   "3003220": {

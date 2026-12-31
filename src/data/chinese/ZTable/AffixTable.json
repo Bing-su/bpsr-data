@@ -4556,6 +4556,22 @@
     "Remark": "S1钥匙库",
     "TargetType": 1
   },
+  "940101": {
+    "Description": "怪物的生命值和攻击力大幅提升，并且会在战斗一段时间后解放全部力量",
+    "Effect": [[1, 4, 852596, 0]],
+    "EffectTime": [[]],
+    "EffectType": 2,
+    "GsChange": 0,
+    "Icon": "ui/atlas/affix/com_affix_waiqiangzhonggan",
+    "Id": 940101,
+    "IsShowUI": true,
+    "Level": 1,
+    "Mutex": [],
+    "Name": "魔素乱流",
+    "PauseLogic": [],
+    "Remark": "",
+    "TargetType": 2
+  },
   "95": {
     "Description": "玩家的最大生命值提高20%",
     "Effect": [[1, 1, 873413, 0]],

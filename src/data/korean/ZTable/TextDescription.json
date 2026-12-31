@@ -1680,10 +1680,10 @@
     "Type": 3
   },
   "1210": {
-    "Description": "힘, 지력, 민첩 <style=\"accent-gn\">2</style>pt마다, <style=\"accent-gn\">1</style>pt 공격력으로 전환됩니다.<br><style=\"accent-gn\">1</style>pt 내구력마다 <style=\"accent-gn\">8</style>pt 최대 체력으로 전환됩니다.<br><style=\"accent-gn\">1%</style> 속공마다 <style=\"accent-gn\">0.6%</style> 공격 속도 및 <style=\"accent-gn\">1%</style> 스킬 시전 속도로 전환됩니다.<br><style=\"accent-gn\">1%</style> 만능마다 주는 대미지, 치료, 실드 부여 시의 퍼센트 보너스가 <style=\"accent-gn\">0.35%</style>씩 증가하며, 대미지를 받을 시의 대미지 감면이 <style=\"accent-gn\">0.15%</style> 감소합니다.<br><style=\"accent-gn\">1%</style>숙련마다 <style=\"accent-gn\">0.5%</style> 공통 대미지 증가로 전환됩니다.",
+    "Description": "힘, 지력, 민첩은 <style=\"accent-gn\">2</style>pt당 공격력 <style=\"accent-gn\">1</style>pt로 전환됩니다.<br>내구력은 <style=\"accent-gn\">1</style>pt당 최대 체력 <style=\"accent-gn\">8</style>pt로 전환됩니다.<br>속공은 <style=\"accent-gn\">1%</style>당 공격속도 <style=\"accent-gn\">0.6%</style>와 시전속도 <style=\"accent-gn\">1%</style>로 전환됩니다.<br>만능은 <style=\"accent-gn\">1%</style>당 주는 대미지, 치유량 및 부여하는 실드량의 백분율 보너스를 <style=\"accent-gn\">0.35%</style> 증가시키고, 받는 대미지 경감 효과를 <style=\"accent-gn\">0.15%</style> 증가시킵니다.<br>숙련은 <style=\"accent-gn\">1%</style>당 공용 대미지 증가 <style=\"accent-gn\">0.5%</style>로 전환됩니다.",
     "Id": 1210,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "장인의 힘",
     "Type": 1
   },
@@ -1752,10 +1752,10 @@
     "Type": 3
   },
   "1219": {
-    "Description": "힘, 지력, 민첩이 <style=\"accent-gn\">2</style>pt당 공격력 <style=\"accent-gn\">1</style>pt로 전환됩니다.<br>내구력이 <style=\"accent-gn\">1</style>pt당 최대 체력 <style=\"accent-gn\">8</style>pt로 전환됩니다.<br>보유 중인 <style=\"accent-gn\">치명타%</style>, <style=\"accent-gn\">행운%</style>, <style=\"accent-gn\">숙련%</style>, <style=\"accent-gn\">속공%</style> 그리고 <style=\"accent-gn\">만능%</style>가 원래 효과를 잃는 대신, 새로운 능력을 얻습니다: 현재 공명 스킬의 스킬 대미지가 반드시 치명타로 적중하며, 치명타 대미지는 <style=\"accent-gn\">치명타%+행운%+숙련%+속공%+만능%</style>의 합계 수치로 계산됩니다.",
+    "Description": "힘, 지력, 민첩은 <style=\"accent-gn\">2</style>pt당 공격력 <style=\"accent-gn\">1</style>pt로 전환됩니다.<br>내구력은 <style=\"accent-gn\">1</style>pt당 최대 체력 <style=\"accent-gn\">8</style>pt로 전환됩니다.<br>보유 중인 <style=\"accent-gn\">치명타%</style>, <style=\"accent-gn\">행운%</style>, <style=\"accent-gn\">숙련%</style>, <style=\"accent-gn\">속공%</style> 및 <style=\"accent-gn\">만능%</style>는 기존 효과를 잃고 다음 효과를 얻습니다: 현재 공명 스킬의 스킬 대미지는 반드시 치명타가 적용됩니다. 단, 치명타 대미지는 <style=\"accent-gn\">치명타%+행운%+숙련%+속공%+만능%</style>의 합계로 고정됩니다.",
     "Id": 1219,
     "Par": 0,
-    "ShowRule": 2,
+    "ShowRule": 1,
     "Text": "능력치 전환",
     "Type": 1
   },
@@ -1829,6 +1829,14 @@
     "Par": 0,
     "ShowRule": 1,
     "Text": "환멸의 충격",
+    "Type": 1
+  },
+  "1230": {
+    "Description": "힘, 지력, 민첩은 <style=\"accent-gn\">2</style>pt당 공격력 <style=\"accent-gn\">1</style>pt로 전환됩니다.<br>내구력은 <style=\"accent-gn\">1</style>pt당 최대 체력 <style=\"accent-gn\">8</style>pt로 전환됩니다.<br>속공은 <style=\"accent-gn\">1%</style>당 공격속도 <style=\"accent-gn\">1%</style>와 흑염 돌진참의 쿨타임 회복 속도 <style=\"accent-gn\">1.5%</style>로 전환됩니다.<br>만능은 <style=\"accent-gn\">1%</style>당 주는 대미지, 치유량 및 부여하는 실드량의 백분율 보너스를 <style=\"accent-gn\">0.35%</style> 증가시키고, 받는 대미지 경감 효과를 <style=\"accent-gn\">0.15%</style> 증가시킵니다.<br>숙련은 <style=\"accent-gn\">1%</style>당 흑염 돌진참과 염광 관류의 원소 대미지 <style=\"accent-gn\">1.85%</style>로 전환됩니다.",
+    "Id": 1230,
+    "Par": 0,
+    "ShowRule": 1,
+    "Text": "능력치 재구성",
     "Type": 1
   },
   "1500": {

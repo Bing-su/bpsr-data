@@ -3379,6 +3379,32 @@
     "Name": "激怒持续时间",
     "UpperLimit": 10000
   },
+  "90269": {
+    "AttrDesc": "全子弹大小",
+    "AttrIcon": "",
+    "AttrParams": [],
+    "AttrType": 0,
+    "Desc": "",
+    "Id": 90269,
+    "IsSyncClient": true,
+    "LogicType": 0,
+    "LowerLimit": 0,
+    "Name": "冷酷征伐爆裂倍率",
+    "UpperLimit": 999999
+  },
+  "90270": {
+    "AttrDesc": "全子弹大小",
+    "AttrIcon": "",
+    "AttrParams": [2704, 2708],
+    "AttrType": 103,
+    "Desc": "",
+    "Id": 90270,
+    "IsSyncClient": true,
+    "LogicType": 1,
+    "LowerLimit": 0,
+    "Name": "黑炎突进斩冷却速度",
+    "UpperLimit": 999999
+  },
   "90300": {
     "AttrDesc": "全子弹大小",
     "AttrIcon": "",

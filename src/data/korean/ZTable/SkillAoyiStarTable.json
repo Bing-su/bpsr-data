@@ -9452,6 +9452,98 @@
     ],
     "UpgradeExtraCost": []
   },
+  "436": {
+    "BondsFraction": 8,
+    "BuffPar": [],
+    "Des": "스킬 효과 강화, 단계1",
+    "FightValue": 89,
+    "FloatParameter": [["cd2706", "500"]],
+    "Id": 436,
+    "Level": 1,
+    "ModelPointScale": [],
+    "Name": "개조 단계1",
+    "SkillId": 3896,
+    "TransformationType": [
+      [7, 3896, 1],
+      [1, 11334, 936],
+      [1, 11344, 936]
+    ],
+    "UlockSkillLevel": [[1, 2]],
+    "UpgradeCost": [
+      [3011003, 1],
+      [1052119, 16]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "437": {
+    "BondsFraction": 9,
+    "BuffPar": [],
+    "Des": "스킬 효과 강화, 단계2",
+    "FightValue": 179,
+    "FloatParameter": [["cd2706", "1000"]],
+    "Id": 437,
+    "Level": 2,
+    "ModelPointScale": [],
+    "Name": "개조 단계2",
+    "SkillId": 3896,
+    "TransformationType": [
+      [7, 3896, 2],
+      [1, 11334, 1152],
+      [1, 11344, 1152]
+    ],
+    "UlockSkillLevel": [[1, 4]],
+    "UpgradeCost": [
+      [3011003, 1],
+      [1052119, 24]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "438": {
+    "BondsFraction": 10,
+    "BuffPar": [],
+    "Des": "스킬 효과 강화, 단계3",
+    "FightValue": 328,
+    "FloatParameter": [["cd2706", "1500"]],
+    "Id": 438,
+    "Level": 3,
+    "ModelPointScale": [],
+    "Name": "개조 단계3",
+    "SkillId": 3896,
+    "TransformationType": [
+      [7, 3896, 3],
+      [1, 11334, 1368],
+      [1, 11344, 1368]
+    ],
+    "UlockSkillLevel": [[1, 6]],
+    "UpgradeCost": [
+      [3011003, 1],
+      [1052119, 40]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "439": {
+    "BondsFraction": 11,
+    "BuffPar": [],
+    "Des": "스킬 효과 강화, 단계4",
+    "FightValue": 418,
+    "FloatParameter": [["cd2706", "2000"]],
+    "Id": 439,
+    "Level": 4,
+    "ModelPointScale": [],
+    "Name": "개조 단계4",
+    "SkillId": 3896,
+    "TransformationType": [
+      [7, 3896, 4],
+      [1, 11334, 1584],
+      [1, 11344, 1584]
+    ],
+    "UlockSkillLevel": [[1, 8]],
+    "UpgradeCost": [
+      [3011003, 1],
+      [1052119, 48]
+    ],
+    "UpgradeExtraCost": []
+  },
   "44": {
     "BondsFraction": 11,
     "BuffPar": [],
@@ -9472,6 +9564,142 @@
     "UpgradeCost": [
       [3010010, 1],
       [1052117, 30]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "440": {
+    "BondsFraction": 12,
+    "BuffPar": [],
+    "Des": "스킬 효과 강화, 단계5",
+    "FightValue": 597,
+    "FloatParameter": [["cd2706", "2500"]],
+    "Id": 440,
+    "Level": 5,
+    "ModelPointScale": [1.0, 0.6000000238418579, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "Name": "개조 단계5",
+    "SkillId": 3896,
+    "TransformationType": [
+      [7, 3896, 5],
+      [1, 11334, 1800],
+      [1, 11344, 1800]
+    ],
+    "UlockSkillLevel": [[1, 10]],
+    "UpgradeCost": [
+      [3011003, 1],
+      [1052119, 64]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "441": {
+    "BondsFraction": 8,
+    "BuffPar": [[46592]],
+    "Des": "스킬 효과 강화, 단계1",
+    "FightValue": 89,
+    "FloatParameter": [["attrPer", "200"]],
+    "Id": 441,
+    "Level": 1,
+    "ModelPointScale": [],
+    "Name": "개조 단계1",
+    "SkillId": 3894,
+    "TransformationType": [
+      [7, 3894, 1],
+      [3, 2110195, 1]
+    ],
+    "UlockSkillLevel": [[1, 2]],
+    "UpgradeCost": [
+      [3011004, 1],
+      [1052119, 16]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "442": {
+    "BondsFraction": 9,
+    "BuffPar": [[57344]],
+    "Des": "스킬 효과 강화, 단계2",
+    "FightValue": 179,
+    "FloatParameter": [["attrPer", "400"]],
+    "Id": 442,
+    "Level": 2,
+    "ModelPointScale": [],
+    "Name": "개조 단계2",
+    "SkillId": 3894,
+    "TransformationType": [
+      [7, 3894, 2],
+      [3, 2110195, 1]
+    ],
+    "UlockSkillLevel": [[1, 4]],
+    "UpgradeCost": [
+      [3011004, 1],
+      [1052119, 24]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "443": {
+    "BondsFraction": 10,
+    "BuffPar": [[68096]],
+    "Des": "스킬 효과 강화, 단계3",
+    "FightValue": 328,
+    "FloatParameter": [["attrPer", "600"]],
+    "Id": 443,
+    "Level": 3,
+    "ModelPointScale": [],
+    "Name": "개조 단계3",
+    "SkillId": 3894,
+    "TransformationType": [
+      [7, 3894, 3],
+      [3, 2110195, 1],
+      [8, 3894, 20000]
+    ],
+    "UlockSkillLevel": [[1, 6]],
+    "UpgradeCost": [
+      [3011004, 1],
+      [1052119, 40]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "444": {
+    "BondsFraction": 11,
+    "BuffPar": [[78848]],
+    "Des": "스킬 효과 강화, 단계4",
+    "FightValue": 418,
+    "FloatParameter": [["attrPer", "800"]],
+    "Id": 444,
+    "Level": 4,
+    "ModelPointScale": [],
+    "Name": "개조 단계4",
+    "SkillId": 3894,
+    "TransformationType": [
+      [7, 3894, 4],
+      [3, 2110195, 1],
+      [8, 3894, 20000]
+    ],
+    "UlockSkillLevel": [[1, 8]],
+    "UpgradeCost": [
+      [3011004, 1],
+      [1052119, 48]
+    ],
+    "UpgradeExtraCost": []
+  },
+  "445": {
+    "BondsFraction": 12,
+    "BuffPar": [[89600]],
+    "Des": "스킬 효과 강화, 단계5",
+    "FightValue": 597,
+    "FloatParameter": [["attrPer", "1000"]],
+    "Id": 445,
+    "Level": 5,
+    "ModelPointScale": [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0],
+    "Name": "개조 단계5",
+    "SkillId": 3894,
+    "TransformationType": [
+      [7, 3894, 5],
+      [3, 2110195, 1],
+      [8, 3894, 40000]
+    ],
+    "UlockSkillLevel": [[1, 10]],
+    "UpgradeCost": [
+      [3011004, 1],
+      [1052119, 64]
     ],
     "UpgradeExtraCost": []
   },

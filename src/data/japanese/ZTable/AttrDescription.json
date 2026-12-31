@@ -111,6 +111,10 @@
     "Description": "効果：魔法ダメージ強化度<style=\"accent-gn\">+{*Decision.unmarknormal(2)*}</style><br>（持続<style=\"accent-gn\">10</style>分、再使用で延長可。上限は<style=\"accent-gn\">720</style>分）",
     "Id": 2033180
   },
+  "2110195": {
+    "Description": "会心、ファスト、幸運、器用さ、万能からステータスを1つ選択し、その値が+<style=\"accent-gn\">{*Decision.unmarknormal(1)*}</style>。<br>スキル装着時は会心が選択される。非戦闘時に現在の共鳴スキルを発動するたび、ファスト、幸運、器用さ、万能の順に切り替わる。他のスキルを発動してから5秒間と戦闘中は、ステータスを切り替えられない。",
+    "Id": 2110195
+  },
   "2200010": {
     "Description": "お楽しみに",
     "Id": 2200010
@@ -304,7 +308,7 @@
     "Id": 2200480
   },
   "2200490": {
-    "Description": "<linktext=1584><style=\"ItemQuality_5\">墜竜閃</style></linktext>、<linktext=1585><style=\"ItemQuality_5\">瞬影斬</style></linktext>を発動するたび<style=\"accent-gn\">雷圧</style>+<style=\"accent-gn\">4</style>スタック。<style=\"accent-gn\">雷圧</style>は最大<style=\"accent-gn\">8</style>スタックまで。<br>雷閃の発動速度が大幅にアップする。",
+    "Description": "<style=\"accent-gn\">抜刀真空波</style>を強化する。<linktext=1584><style=\"ItemQuality_5\">墜竜閃</style></linktext>または<linktext=1585><style=\"ItemQuality_5\">瞬影斬</style></linktext>を発動するたびに獲得する<style=\"accent-gn\">雷圧</style>が<style=\"accent-gn\">4</style>スタックに増加する。<style=\"accent-gn\">雷圧</style>は最大<style=\"accent-gn\">8</style>スタックまで。<br>雷閃の発動速度が大幅にアップする。",
     "Id": 2200490
   },
   "2200500": {
@@ -376,7 +380,7 @@
     "Id": 2200660
   },
   "2200670": {
-    "Description": "<linktext=1100><style=\"ItemQuality_5\">雷撃</style></linktext>の雷属性ボーナス+<style=\"accent-gn\">50%</style>。但し、会心ダメージを与えられない。",
+    "Description": "<linktext=1100><style=\"ItemQuality_5\">雷撃</style></linktext>の雷属性ボーナス+<style=\"accent-gn\">50%</style>。但し、<linktext=1100><style=\"ItemQuality_5\">雷撃</style></linktext>は会心ダメージを与えられない。",
     "Id": 2200670
   },
   "2200680": {
@@ -444,7 +448,7 @@
     "Id": 2201140
   },
   "2201150": {
-    "Description": "<linktext=1543><style=\"ItemQuality_5\">勇壮砦壁</style></linktext>の有効中、</linktext><style=\"magic\">魔法ダメージ</style>を<linktext=1170><style=\"ItemQuality_5\">レジスト</style>できる。",
+    "Description": "<linktext=1543><style=\"ItemQuality_5\">勇壮砦壁</style></linktext>の有効中、<style=\"magic\">魔法ダメージ</style>を<linktext=1170><style=\"ItemQuality_5\">レジスト</style></linktext>できる。",
     "Id": 2201150
   },
   "2201160": {
@@ -1124,7 +1128,7 @@
     "Id": 2203430
   },
   "2203440": {
-    "Description": "<linktext=1138><style=\"ItemQuality_5\">閃心強化</style></linktext>状態時、<linktext=1580><style=\"ItemQuality_5\">レイジショット</style></linktext>を<style=\"accent-gn\">30</style>秒間チャージし続け、その完了後に<linktext=1602><style=\"ItemQuality_5\">レイジブラスト</style></linktext>に派生する。<br><linktext=1602><style=\"ItemQuality_5\">レイジブラスト</style></linktext>を発動すると、直ちに<style=\"accent-gn\">光源</style>が最大値まで回復する。",
+    "Description": "<linktext=1138><style=\"ItemQuality_5\">閃心強化</style></linktext>状態時、<linktext=1580><style=\"ItemQuality_5\">レイジショット</style></linktext>を<style=\"accent-gn\">30</style>秒間チャージし続け、チャージ完了後に<linktext=1580><style=\"ItemQuality_5\">レイジショット</style></linktext>が<linktext=1602><style=\"ItemQuality_5\">レイジブラスト</style></linktext>に派生する。<br><linktext=1602><style=\"ItemQuality_5\">レイジブラスト</style></linktext>を発動すると、直ちに<style=\"accent-gn\">光源</style>が最大値まで回復する。",
     "Id": 2203440
   },
   "2203450": {
@@ -1152,7 +1156,7 @@
     "Id": 2203500
   },
   "2203510": {
-    "Description": "<linktext=1549><style=\"ItemQuality_5\">ワイルドコール</style></linktext>発動後の<style=\"accent-gn\">10</style>秒間に同スキルを再発動すると、フィールドの全野獣に命令して直ちに<linktext=1145><style=\"ItemQuality_5\">踏撃</style></linktext>を発動させることができる。",
+    "Description": "<linktext=1549><style=\"ItemQuality_5\">ワイルドコール</style></linktext>発動後の<style=\"accent-gn\">10</style>秒間に<linktext=1549><style=\"ItemQuality_5\">ワイルドコール</style></linktext>を再発動すると、フィールドの全野獣に命令して直ちに<linktext=1145><style=\"ItemQuality_5\">踏撃</style></linktext>を発動させることができる。",
     "Id": 2203510
   },
   "2203520": {
@@ -1208,7 +1212,7 @@
     "Id": 2203640
   },
   "2203650": {
-    "Description": "<linktext=1582><style=\"ItemQuality_5\">チャージショット</style></linktext>が対象に命中すると<linktext=1148><style=\"ItemQuality_5\">弓心</style></linktext>を<style=\"accent-gn\">2</style>スタック付与する（会心だった場合は<style=\"accent-gn\">5</style>スタック）。",
+    "Description": "<linktext=1582><style=\"ItemQuality_5\">チャージショット</style></linktext>が対象に命中すると<linktext=1148><style=\"ItemQuality_5\">弓心</style></linktext>を<style=\"accent-gn\">2</style>スタック付与する（会心だった場合は<linktext=1148><style=\"ItemQuality_5\">弓心</style></linktext>を<style=\"accent-gn\">5</style>スタック付与する）。",
     "Id": 2203650
   },
   "2203660": {
@@ -1276,7 +1280,7 @@
     "Id": 2204140
   },
   "2204150": {
-    "Description": "<linktext=1512><style=\"ItemQuality_5\">フロストファング</style></linktext>で会心と幸運の一撃が同時発生した場合、<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>を直ちにリキャストする。すでにリキャスト済みだった場合は<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>を自動発動する（但し、そのダメージは半減）。1.5秒間に最大3回まで発動可能（攻撃速度の影響を受ける）。",
+    "Description": "<linktext=1512><style=\"ItemQuality_5\">フロストファング</style></linktext>で会心と幸運の一撃が同時発生した場合、<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>を直ちにリキャストする。すでに<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>がリキャスト済みだった場合は<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>を自動発動する（但し、その<linktext=1511><style=\"ItemQuality_5\">メテオストーム</style></linktext>のダメージは半減）。1.5秒間に最大3回まで発動可能（攻撃速度の影響を受ける）。",
     "Id": 2204150
   },
   "2204160": {
@@ -1860,7 +1864,7 @@
     "Id": 2206240
   },
   "2206250": {
-    "Description": "<linktext=1175><style=\"ItemQuality_5\">光盾障壁</style></linktext>が<style=\"accent-gn\">5</style>スタック以下だった場合、ダメージを受けてもスタック数を失わない。<style=\"accent-gn\">6</style>スタック以上だった場合は、ダメージを受けると<style=\"accent-gn\">50%</style>の固定確率で失わない。",
+    "Description": "<linktext=1175><style=\"ItemQuality_5\">光盾障壁</style></linktext>が<style=\"accent-gn\">5</style>スタック以下だった場合、ダメージを受けてもスタック数を失わない。<linktext=1175><style=\"ItemQuality_5\">光盾障壁</style></linktext>が<style=\"accent-gn\">6</style>スタック以上だった場合は、ダメージを受けると<style=\"accent-gn\">50%</style>の固定確率で失わない。",
     "Id": 2206250
   },
   "2206260": {
@@ -1872,7 +1876,7 @@
     "Id": 2206270
   },
   "2206280": {
-    "Description": "<linktext=1560><style=\"ItemQuality_5\">ホーリーリング</style></linktext>内のエネミー<style=\"accent-gn\">1</style>体につき、<linktext=1560><style=\"ItemQuality_5\">ホーリーリング</style></linktext>のダメージ+<style=\"accent-gn\">25%</style>、回復効果+<style=\"accent-gn\">5%</style>（影響するエネミーは最大<style=\"accent-gn\">10</style>体まで）。",
+    "Description": "<linktext=1560><style=\"ItemQuality_5\">ホーリーリング</style></linktext>内のエネミー<style=\"accent-gn\">1</style>体につき、<linktext=1560><style=\"ItemQuality_5\">ホーリーリング</style></linktext>のダメージ+<style=\"accent-gn\">25%</style>、<linktext=1560><style=\"ItemQuality_5\">ホーリーリング</style></linktext>の回復効果+<style=\"accent-gn\">5%</style>（影響するエネミーは最大<style=\"accent-gn\">10</style>体まで）。",
     "Id": 2206280
   },
   "2206290": {
@@ -2184,7 +2188,7 @@
     "Id": 2207360
   },
   "2207370": {
-    "Description": "<linktext=1614><style=\"ItemQuality_5\">ブレイブメロディー</style></linktext>発動時、自身が<linktext=1102><style=\"ItemQuality_5\">剛体</style></linktext>を獲得し、受けるダメージ軽減+<style=\"accent-gn\">25%</style>、移動速度+<style=\"accent-gn\">10%</style>。<br>タフコードを付与し、1スタックにつき最大HP+<style=\"accent-gn\">0.5%</style>（最大で最大HPの<style=\"accent-gn\">2.5%</style>まで）。持続<style=\"accent-gn\">5</style>秒（スタック上限の<style=\"accent-gn\">5</style>スタックに達すると持続時間はリセットされない）。",
+    "Description": "<linktext=1614><style=\"ItemQuality_5\">ブレイブメロディー</style></linktext>発動時、自身が<linktext=1102><style=\"ItemQuality_5\">剛体</style></linktext>を獲得し、受けるダメージ軽減+<style=\"accent-gn\">25%</style>、移動速度+<style=\"accent-gn\">10%</style>。<br><linktext=1614><style=\"ItemQuality_5\">ブレイブメロディー</style></linktext>発動時にタフコードを付与し、1スタックにつき最大HP+<style=\"accent-gn\">0.5%</style>（最大で最大HPの<style=\"accent-gn\">2.5%</style>まで）。持続<style=\"accent-gn\">5</style>秒（スタック上限の<style=\"accent-gn\">5</style>スタックに達すると持続時間はリセットされない）。",
     "Id": 2207370
   },
   "2207380": {
@@ -2264,7 +2268,7 @@
     "Id": 2207560
   },
   "2207570": {
-    "Description": "<linktext=1606><style=\"ItemQuality_5\">ヒーリングメロディー</style></linktext>発動時、<linktext=1607><style=\"ItemQuality_5\">サージクインテット</style></linktext>にダメージ効果が付与され、合計ダメージ倍率が回復倍率と等しくなる。<br>かつ、自身の受けるダメージ<style=\"accent-gn\">-（10%+ファスト%×0.4）（最大で計-30%）</style>。",
+    "Description": "<linktext=1606><style=\"ItemQuality_5\">ヒーリングメロディー</style></linktext>発動時、<linktext=1607><style=\"ItemQuality_5\">サージクインテット</style></linktext>にダメージ効果が付与され、合計ダメージ倍率が回復倍率と等しくなる。<br><linktext=1606><style=\"ItemQuality_5\">ヒーリングメロディー</style></linktext>発動時、自身の受けるダメージ<style=\"accent-gn\">-（10%+ファスト%×0.4）（最大で計-30%）</style>。",
     "Id": 2207570
   },
   "2207580": {
@@ -2500,7 +2504,7 @@
     "Id": 2208470
   },
   "2208480": {
-    "Description": "<linktext=1627><style=\"ItemQuality_5\">ラーヴァインパクト</style></linktext>が、発動<style=\"accent-gn\">2</style>回ごとに<linktext=1628><style=\"ItemQuality_5\">クリムゾンインパクト</style></linktext>に派生する。",
+    "Description": "<linktext=1627><style=\"ItemQuality_5\">ラーヴァインパクト</style></linktext>を<style=\"accent-gn\">2</style>回発動するごとに、<linktext=1627><style=\"ItemQuality_5\">ラーヴァインパクト</style></linktext>が<linktext=1628><style=\"ItemQuality_5\">クリムゾンインパクト</style></linktext>に派生する。",
     "Id": 2208480
   },
   "2208490": {
@@ -2512,7 +2516,7 @@
     "Id": 2208500
   },
   "2208510": {
-    "Description": "<linktext=1630><style=\"ItemQuality_5\">バーニングクロス</style></linktext>、<linktext=1627><style=\"ItemQuality_5\">ラーヴァインパクト</style></linktext>とその強化スキル（<linktext=1628><style=\"ItemQuality_5\">クリムゾンインパクト</style></linktext>）の発動時、<linktext=1211><style=\"ItemQuality_5\">炎魂</style></linktext>を最大<style=\"accent-gn\">2</style>スタック消費し、1スタックにつきその回のスキルの火属性ボーナス+<style=\"accent-gn\">10%</style>。",
+    "Description": "<linktext=1630><style=\"ItemQuality_5\">バーニングクロス</style></linktext>、<linktext=1627><style=\"ItemQuality_5\">ラーヴァインパクト</style></linktext>とその強化スキル（<linktext=1628><style=\"ItemQuality_5\">クリムゾンインパクト</style></linktext>）の発動時、<linktext=1211><style=\"ItemQuality_5\">炎魂</style></linktext>を最大<style=\"accent-gn\">2</style>スタック消費し、<linktext=1211><style=\"ItemQuality_5\">炎魂</style></linktext>1スタックにつきその回のスキルの火属性ボーナス+<style=\"accent-gn\">10%</style>。",
     "Id": 2208510
   },
   "2208520": {
@@ -7072,7 +7076,7 @@
     "Id": 3401190
   },
   "3401191": {
-    "Description": "自身の周囲<style=\"accent-gn\">5</style>mにフレイムショックを与え、接触したエネミー対象に攻撃力の<style=\"accent-gn\">350%</style>の<style=\"magic\">魔法ダメージ</style>を与える。",
+    "Description": "自身の周囲<style=\"accent-gn\">5</style>mに焔波を与え、接触したエネミー対象に攻撃力の<style=\"accent-gn\">350%</style>の<style=\"magic\">魔法ダメージ</style>を与える。",
     "Id": 3401191
   },
   "3401192": {

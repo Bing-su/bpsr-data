@@ -3,7 +3,7 @@
     "DefActionId": 10001,
     "EmoteGroup": 101,
     "Id": 1,
-    "ModelTargetId": [1008800, 1011901, 25026001],
+    "ModelTargetId": [1008800, 1011901, 25026001, 50320009],
     "Name": "아이로나",
     "PhotoCallCondition": [],
     "RelateEntityType": 1
@@ -62,6 +62,15 @@
     "PhotoCallCondition": [],
     "RelateEntityType": 2
   },
+  "1006": {
+    "DefActionId": 40,
+    "EmoteGroup": 10006,
+    "Id": 1006,
+    "ModelTargetId": [14010006],
+    "Name": "리무루",
+    "PhotoCallCondition": [],
+    "RelateEntityType": 2
+  },
   "11": {
     "DefActionId": 10066,
     "EmoteGroup": 111,
@@ -89,11 +98,29 @@
     "PhotoCallCondition": [],
     "RelateEntityType": 1
   },
+  "14": {
+    "DefActionId": 40,
+    "EmoteGroup": 117,
+    "Id": 14,
+    "ModelTargetId": [50320004],
+    "Name": "리무루",
+    "PhotoCallCondition": [],
+    "RelateEntityType": 1
+  },
+  "15": {
+    "DefActionId": 40,
+    "EmoteGroup": 118,
+    "Id": 15,
+    "ModelTargetId": [50320005],
+    "Name": "베루도라",
+    "PhotoCallCondition": [],
+    "RelateEntityType": 1
+  },
   "2": {
     "DefActionId": 10013,
     "EmoteGroup": 102,
     "Id": 2,
-    "ModelTargetId": [1011902],
+    "ModelTargetId": [1011902, 50320010],
     "Name": "티나",
     "PhotoCallCondition": [],
     "RelateEntityType": 1
@@ -156,7 +183,7 @@
     "DefActionId": 10053,
     "EmoteGroup": 109,
     "Id": 9,
-    "ModelTargetId": [1011913],
+    "ModelTargetId": [1011913, 50320011],
     "Name": "올베라",
     "PhotoCallCondition": [],
     "RelateEntityType": 1
