@@ -2,26 +2,20 @@ amends "hk:/Config.pkl"
 import "hk:/Builtins.pkl"
 // Using a coding agent? See https://hk.jdx.dev/agents
 
-local linters = new Mapping {
+steps {
     ["trailing-whitespace"] = Builtins.trailing_whitespace
     ["mixed-line-ending"] = Builtins.mixed_line_ending
     ["newlines"] = Builtins.newlines
 
-    ["oxfmt"] = (Builtins.oxfmt) {
-        prefix = List("pnpm", "run")
-        output_summary = "hide"
-        batch = true
-        batch_min_files = 1000
+    ["oxfmt"] {
+        check = "pnpm run oxfmt --check"
+        fix = "pnpm run oxfmt"
     }
-    ["oxlint"] = (Builtins.ox_lint) {
-        prefix = List("pnpm", "run")
-        output_summary = "hide"
-        batch = true
-        batch_min_files = 1000
+    ["oxlint"] {
+        check = "pnpm run oxlint"
+        fix = "pnpm run oxlint --fix"
     }
     ["tombi-format"] = (Builtins.tombi_format) {
         exclude = List("*.lock")
     }
 }
-
-steps = linters

@@ -13,20 +13,21 @@
   },
   "dependencies": {
     "@astrojs/svelte": "^9.1.7",
-    "@lucide/svelte": "^1.91.0",
+    "@lucide/svelte": "^1.96.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.5",
     "daisyui": "^5.8.3",
-    "svelte": "^5.61.0",
+    "svelte": "^5.63.1",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
+    "@sveltejs/ts-content-mapper": "^0.2.2",
     "@types/node": "^26.6.12",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "oxfmt": ">=0",
-    "oxlint": "^1.97.0",
-    "svelte-check-native": "^1.18.1",
-    "tsrs": "7.1.0-rc.4",
+    "oxlint": "^1.100.0",
+    "svelte-check-native": "^2.2.1",
+    "tsrs": "^7.1.0",
     "typescript": "^6.0.3"
   },
   "engines": {

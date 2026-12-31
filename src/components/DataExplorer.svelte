@@ -136,9 +136,7 @@
     <header class="flex items-start gap-2">
       <div class="mr-auto">
         <h1 class="text-2xl font-bold">BPSR Data</h1>
-        <p class="mt-1 text-sm opacity-70">
-          {files.length.toLocaleString("en-US")} JSON files
-        </p>
+        <p class="mt-1 text-sm opacity-70">{files.length.toLocaleString("en-US")} JSON files</p>
       </div>
       <label class="swap swap-rotate btn btn-circle btn-sm btn-ghost min-h-11 min-w-11">
         <input
@@ -186,9 +184,7 @@
       {visibleFiles.length.toLocaleString("en-US")} tables
     </p>
     {#if selectedTableHidden}
-      <p class="text-sm" role="status">
-        Viewing {selectedTable}, hidden by search.
-      </p>
+      <p class="text-sm" role="status">Viewing {selectedTable}, hidden by search.</p>
     {/if}
     <div
       class="h-64 w-full overflow-auto border border-base-300 lg:h-auto lg:flex-1"
@@ -198,9 +194,13 @@
       {#each visibleFiles as option}
         <button
           type="button"
-          class="flex min-h-11 w-full items-start gap-3 px-4 py-2 text-left text-sm hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-base-content focus-visible:outline-offset-[-2px]"
-          class:bg-base-200={selectedTable === option.table}
-          class:font-semibold={selectedTable === option.table}
+          class={[
+            "flex min-h-11 w-full items-start gap-3 px-4 py-2 text-left text-sm hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-base-content focus-visible:outline-offset-[-2px]",
+            {
+              "bg-base-200": selectedTable === option.table,
+              "font-semibold": selectedTable === option.table,
+            },
+          ]}
           aria-pressed={selectedTable === option.table}
           onclick={() => {
             selectedTable = option.table;
@@ -208,9 +208,9 @@
           }}
         >
           <span class="min-w-0 flex-1 break-all">{option.table}</span>
-          <span class="shrink-0 tabular-nums opacity-70"
-            >{fileSizeFormatter.format(option.size)}</span
-          >
+          <span class="shrink-0 tabular-nums opacity-70">
+            {fileSizeFormatter.format(option.size)}
+          </span>
         </button>
       {/each}
     </div>
@@ -251,8 +251,7 @@
         <!-- Keep adjacent actions stationary when the label changes, e.g. Wrap to Unwrap. -->
         <button
           type="button"
-          class="btn btn-ghost btn-sm min-h-11 w-36 shrink-0"
-          class:btn-active={wrapJson}
+          class={["btn btn-ghost btn-sm min-h-11 w-36 shrink-0", { "btn-active": wrapJson }]}
           aria-pressed={wrapJson}
           onclick={() => (wrapJson = !wrapJson)}
         >
@@ -270,6 +269,7 @@
       class="min-h-80 flex-1 overflow-auto rounded-box bg-neutral p-4 text-sm leading-6 text-neutral-content"
       data-wrap={wrapJson}
       role="region"
-      aria-label="JSON content"><code>{jsonContent}</code></pre>
+      aria-label="JSON content"
+    ><code>{jsonContent}</code></pre>
   </section>
 </main>
